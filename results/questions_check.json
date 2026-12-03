@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-06T09:13:59+00:00",
+  "checked_at": "2026-12-03T03:16:01+00:00",
   "to_review": [],
   "questions": [
     {
       "id": "q001",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
@@ -19,14 +19,14 @@
     {
       "id": "q003",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q004",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.002,
       "error": null,
       "degenerate": false
     },
@@ -39,57 +39,57 @@
     },
     {
       "id": "q006",
-      "rows": 68,
-      "seconds": 0.037,
+      "rows": 71,
+      "seconds": 0.033,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q007",
       "rows": 1,
-      "seconds": 0.094,
+      "seconds": 0.072,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q008",
-      "rows": 1673,
-      "seconds": 0.005,
+      "rows": 1668,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q009",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q010",
       "rows": 5,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q011",
       "rows": 1,
-      "seconds": 0.088,
+      "seconds": 0.068,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q012",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q013",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
@@ -110,7 +110,7 @@
     {
       "id": "q016",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
@@ -124,7 +124,7 @@
     {
       "id": "q018",
       "rows": 1,
-      "seconds": 0.001,
+      "seconds": 0.0,
       "error": null,
       "degenerate": false
     },
@@ -138,28 +138,28 @@
     {
       "id": "q020",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q021",
       "rows": 15,
-      "seconds": 0.011,
+      "seconds": 0.008,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q022",
       "rows": 1,
-      "seconds": 0.014,
+      "seconds": 0.011,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q023",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
@@ -173,7 +173,7 @@
     {
       "id": "q025",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
@@ -187,14 +187,14 @@
     {
       "id": "q027",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.006,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q028",
       "rows": 1,
-      "seconds": 0.112,
+      "seconds": 0.094,
       "error": null,
       "degenerate": false
     },
@@ -208,77 +208,77 @@
     {
       "id": "q030",
       "rows": 1,
-      "seconds": 0.052,
+      "seconds": 0.041,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q031",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q032",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q033",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q034",
       "rows": 7,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q035",
       "rows": 1,
-      "seconds": 0.012,
+      "seconds": 0.01,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q036",
       "rows": 1,
-      "seconds": 0.026,
+      "seconds": 0.02,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q037",
       "rows": 5,
-      "seconds": 0.026,
+      "seconds": 0.02,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q038",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.002,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q039",
       "rows": 1,
-      "seconds": 0.098,
+      "seconds": 0.074,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q040",
       "rows": 1,
-      "seconds": 0.018,
+      "seconds": 0.009,
       "error": null,
       "degenerate": false
     },
@@ -292,21 +292,21 @@
     {
       "id": "q042",
       "rows": 1,
-      "seconds": 0.007,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q043",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q044",
       "rows": 5,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
@@ -320,77 +320,77 @@
     {
       "id": "q046",
       "rows": 5,
-      "seconds": 0.006,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q047",
       "rows": 1,
-      "seconds": 0.007,
+      "seconds": 0.006,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q048",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q049",
       "rows": 13,
-      "seconds": 0.152,
+      "seconds": 0.081,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q050",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q051",
       "rows": 7,
-      "seconds": 0.009,
+      "seconds": 0.007,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q052",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q053",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q054",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q055",
       "rows": 1,
-      "seconds": 0.007,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q056",
       "rows": 1,
-      "seconds": 0.085,
+      "seconds": 0.066,
       "error": null,
       "degenerate": false
     },
@@ -404,28 +404,28 @@
     {
       "id": "q058",
       "rows": 1,
-      "seconds": 0.001,
+      "seconds": 0.0,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q059",
       "rows": 1,
-      "seconds": 0.008,
+      "seconds": 0.006,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q060",
       "rows": 1,
-      "seconds": 0.199,
+      "seconds": 0.149,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q061",
       "rows": 1,
-      "seconds": 0.001,
+      "seconds": 0.0,
       "error": null,
       "degenerate": false
     },
@@ -439,7 +439,7 @@
     {
       "id": "q063",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.002,
       "error": null,
       "degenerate": false
     },
@@ -453,28 +453,28 @@
     {
       "id": "q065",
       "rows": 1,
-      "seconds": 0.096,
+      "seconds": 0.076,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q066",
-      "rows": 1673,
-      "seconds": 0.004,
+      "rows": 1668,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q067",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q068",
       "rows": 1,
-      "seconds": 0.089,
+      "seconds": 0.069,
       "error": null,
       "degenerate": false
     },
@@ -516,35 +516,35 @@
     {
       "id": "q074",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q075",
       "rows": 1,
-      "seconds": 0.014,
+      "seconds": 0.01,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q076",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q077",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q078",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.006,
       "error": null,
       "degenerate": false
     },
@@ -558,77 +558,77 @@
     {
       "id": "q080",
       "rows": 1,
-      "seconds": 0.052,
+      "seconds": 0.04,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q081",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q082",
       "rows": 1,
-      "seconds": 0.026,
+      "seconds": 0.021,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q083",
       "rows": 5,
-      "seconds": 0.026,
+      "seconds": 0.02,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q084",
       "rows": 1,
-      "seconds": 0.017,
+      "seconds": 0.008,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q085",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q086",
       "rows": 5,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q087",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q088",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.001,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q089",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q090",
       "rows": 1,
-      "seconds": 0.196,
+      "seconds": 0.148,
       "error": null,
       "degenerate": false
     },
@@ -642,35 +642,35 @@
     {
       "id": "q092",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.002,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q093",
       "rows": 1,
-      "seconds": 0.003,
+      "seconds": 0.002,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q094",
       "rows": 1,
-      "seconds": 0.005,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q095",
       "rows": 1,
-      "seconds": 0.109,
+      "seconds": 0.084,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q096",
       "rows": 1,
-      "seconds": 0.002,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
@@ -691,28 +691,28 @@
     {
       "id": "q099",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q100",
       "rows": 8,
-      "seconds": 0.006,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q101",
       "rows": 1,
-      "seconds": 0.095,
+      "seconds": 0.074,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q102",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.005,
       "error": null,
       "degenerate": false
     },
@@ -726,49 +726,49 @@
     {
       "id": "q104",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q105",
       "rows": 3,
-      "seconds": 0.009,
+      "seconds": 0.007,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q106",
       "rows": 1,
-      "seconds": 0.006,
+      "seconds": 0.004,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q107",
       "rows": 1,
-      "seconds": 0.004,
+      "seconds": 0.003,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q108",
       "rows": 1,
-      "seconds": 0.014,
+      "seconds": 0.011,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q109",
       "rows": 1,
-      "seconds": 0.001,
+      "seconds": 0.0,
       "error": null,
       "degenerate": false
     },
     {
       "id": "q110",
       "rows": 1,
-      "seconds": 0.008,
+      "seconds": 0.006,
       "error": null,
       "degenerate": false
     }

@@ -1,47 +1,47 @@
 {
-  "downloaded_at": "2026-11-06T09:13:55+00:00",
+  "downloaded_at": "2026-12-03T03:15:57+00:00",
   "files": [
     {
       "name": "CIS_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt",
-      "bytes": 3167022,
-      "sha256": "97dcd8fc406e1c0bfb969cad6f66bda489eeede1c9910e2813dd65e1ab71d752"
+      "bytes": 3174121,
+      "sha256": "2e520bd856ff7bc849028ef8f6248b1fc9414d01cd97efced58f659a234b9904"
     },
     {
       "name": "CIS_CIP_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_bdpm.txt",
-      "bytes": 4153824,
-      "sha256": "ff9399a2ff4127b032687c2a28f9682e478c1f89c291b3fc3c928c7469ec1607"
+      "bytes": 4162730,
+      "sha256": "3cd9f47dda63f806b2c56f30d6e78ab383d329ea1c02367638af365a67c52cd2"
     },
     {
       "name": "CIS_COMPO_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt",
-      "bytes": 2720142,
-      "sha256": "18c2eb506602946b8a5010fd56a5339e6571ba8f76480b62dc751dd26c150716"
+      "bytes": 2724516,
+      "sha256": "0a8552de090d38f989d2858f263b2b45e0c364c7502021dce1ee171781fa064e"
     },
     {
       "name": "CIS_GENER_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_GENER_bdpm.txt",
-      "bytes": 1220713,
-      "sha256": "bdcc5d710279f56d6a28af86168e583387f4bd42462a1a706354a455422d1aa7"
+      "bytes": 1218695,
+      "sha256": "1f88d13e78738ee61d0c82fa8fdca0aae5dd624f80d834a2f4330cd0e522e541"
     },
     {
       "name": "CIS_HAS_SMR_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_SMR_bdpm.txt",
-      "bytes": 4615538,
-      "sha256": "78e59667a1ff8ba899838e6498426a9dea537b99b88c74afbe6b29a8d4d7118d"
+      "bytes": 4625384,
+      "sha256": "61c52374fa8b2b09adc1825a7ca23c19b7be809172cd7366c32eec43e81d5169"
     },
     {
       "name": "CIS_HAS_ASMR_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_ASMR_bdpm.txt",
-      "bytes": 4622428,
-      "sha256": "c5f651561dedb325317a559b5f5934407c62776adb429e318fa7494954cce1bc"
+      "bytes": 4634291,
+      "sha256": "1f8dcc0a24e3ef124211f0fc2624d47b40c69a8d1ec19a81c26db6def4138a39"
     },
     {
       "name": "CIS_CPD_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CPD_bdpm.txt",
-      "bytes": 1335040,
-      "sha256": "80fbf7298bc42681e32129980fc31b95f508d6f10b023f930836ecadb42ac8d0"
+      "bytes": 1339525,
+      "sha256": "d485ded0bc0c91ce32bbb2556bcd1edf7649947b497d82e2d92fb319ceee3360"
     },
     {
       "name": "CIS_CIP_Dispo_Spec.txt",
@@ -64,8 +64,8 @@
     {
       "name": "HAS_LiensPageCT_bdpm.txt",
       "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/HAS_LiensPageCT_bdpm.txt",
-      "bytes": 518890,
-      "sha256": "37126c9dbfa5442c740677005d7a8ed4c6b772e65aa4473fb59bcf113a135df4"
+      "bytes": 519990,
+      "sha256": "6c37979297645332bb34066341279fec9b9060c296ab6fcc6626b5c06e25f616"
     }
   ]
 }
